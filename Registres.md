@@ -10,5 +10,5 @@ Graphiquement, l'articulation des marqueurs, des registres et du cadre d'analyse
 
 ## Exemples de registres
 
-* Le registre "relations familiales" comporte les marqueurs : {papa}, maman, etc
+* Le registre "relations familiales" comporte les marqueurs : papa, maman, etc
 * Le registre de la critique peut contenir des marqueurs comme : soi-disant, censé, aurait, ^pseudo, etc
