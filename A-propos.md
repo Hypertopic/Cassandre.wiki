@@ -1,4 +1,5 @@
 Conçu pour assister les chercheurs en sciences humaines et sociales, Cassandre est un outil _interactif_ d'analyse qualitative. 
+
 * Il est interactif au niveau de l'analyse, au sens où il permet d'articuler un corpus de textes et des hypothèses de recherche. 
 * Son interactivité se traduit également entre les utilisateurs, puisque il permet aux différents analystes de confronter et de comparer leur interprétation alternative des textes.
 
