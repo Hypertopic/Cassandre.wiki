@@ -4,7 +4,7 @@ D'horizons disciplinaires variés, les utilisateurs de Cassandre proviennent de 
 
 ![CMI Group](http://cassandre-qda.sourceforge.net/cmi.png)
 ![Service Public Féréral des Finances](http://cassandre-qda.sourceforge.net/spf_finances.png)
-![Agence Wallonne des Télécommunications](http://cassandre-qda.sourceforge.net/awt.png)
+![Agence Wallonne des Télécommunications](http://cassandre-qda.sourceforge.net/old/awt.png)
 ![Université Libre de Bruxelles](http://cassandre-qda.sourceforge.net/ulb.png)
 ![Université de Liège](http://cassandre-qda.sourceforge.net/ulg.png)
 ![Université Mons-Hainaut](http://cassandre-qda.sourceforge.net/umh.png)
