@@ -1,5 +1,4 @@
 
-
 D'horizons disciplinaires variés, les utilisateurs de Cassandre proviennent de milieux académiques comme d'entreprises privées ou d'administrations publiques.
 
 ![CMI Group](http://cassandre-qda.sourceforge.net/cmi.png)
