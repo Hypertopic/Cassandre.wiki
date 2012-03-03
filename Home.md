@@ -1,2 +1,2 @@
-[[A propos|Cassandre en français]]
-[[about Cassandre in English]]
+* [[Choisissez votre langue|A propos]]
+* [[Choose your langage|about]]
