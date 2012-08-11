@@ -9,6 +9,6 @@ Case studies
 
 Qualitative analysis of texts:
 
-* [[Civil society|../../Protocol/wiki/Civil-society]]
+* [Civil society](../../Protocol/wiki/Civil-society)
 * [Financial-crisis](../../../Hypertopic/Protocol/wiki/Financial-crisis)
-* [[Risks perception|https://github.com/Hypertopic/Protocol/wiki/Risks-perception]]
+* [Risks perception](../../Protocol/wiki/Risks-perception)
