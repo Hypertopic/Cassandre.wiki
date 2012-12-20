@@ -8,3 +8,6 @@ L'outil se présente comme une plateforme d'analyse collective de textes. Chaque
 
 ## Confrontation des analyses
 Cassandre fournit des outils d'analyse textuelle. Ce n'est pas tout ! Afin de soutenir l'interaction entre utilisateurs, il s'insère dans une plateforme facilitant la confrontation d'analyses alternatives. La plateforme en question bénéficie des enseignements des recherches sur le soutien du travail collaboratif (CSCW) et sur la gestion des connaissances (KM). Cassandre se conforme au protocole standard [[HyperTopic|http://www.hypertopic.org/]] issu de cette communauté scientifique. 
+
+## En savoir plus
+[[Questions fréquemment posées|https://github.com/Hypertopic/Protocol/wiki/Cassandre-1-FAQ]]
