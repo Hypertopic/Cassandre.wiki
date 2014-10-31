@@ -14,16 +14,22 @@ Chaque analyse part des textes. L'utilisateur identifie, dans ceux-ci, les mots-
 -----------------------
 
 Cassandre ne fait pas tout. Si votre objectif apparaît dans les suivants, mieux vaut ne pas l'utiliser :
-- Compter les mots,
 - Quantifier des entretiens,
-- Faire de la lexicométrie,
 - Établir des tableaux de fréquences,
 - Générer automatiquement des plans factoriels ou des cartes de thèmes.
 
 Confrontation des analyses
 --------------------------
 
-Cassandre fournit des outils d'analyse textuelle. Ce n'est pas tout ! Afin de soutenir l'interaction entre utilisateurs, il s'insère dans une plateforme facilitant la confrontation d'analyses alternatives. La plateforme en question bénéficie des enseignements des recherches sur le soutien du travail collaboratif (CSCW) et sur la gestion des connaissances (KM). Cassandre se conforme au protocole standard [HyperTopic](https://github.com/Hypertopic/Protocol/wiki) issu de cette communauté scientifique. 
+Cassandre fournit des outils d'analyse textuelle. Ce n'est pas tout ! 
+Il s'insère dans une [plateforme](https://github.com/Hypertopic/Protocol/wiki) facilitant la **confrontation** d'analyses alternatives, y compris [réflexives](http://www.squash.ulg.ac.be/logiciels/fonctionnalite/caqdas).
+
+Études de cas
+-------------
+
+- [Société civile](https://github.com/Hypertopic/Protocol/wiki/Civil-society) [EN]
+- [Crise financière](https://github.com/Hypertopic/Protocol/wiki/Financial-crisis) [EN]
+- [Perception des risques](https://github.com/Hypertopic/Protocol/wiki/Risks-perception) [EN]
 
 En savoir plus
 --------------
