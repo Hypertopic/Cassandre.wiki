@@ -34,6 +34,6 @@ Il s'insère dans une [plateforme](https://github.com/Hypertopic/Protocol/wiki) 
 En savoir plus
 --------------
 
-- [sur les registres et les concordances](http://orbi.ulg.ac.be/handle/2268/6123),
-- [sur la confrontation des analyses](http://publications.icd.utt.fr/71376a63935238483d1e86d5690004a3),
-- [sur le paradoxe d'un usage qualitatif de la lexicométrie](http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e610590).
+- [sur les registres et les concordances](http://orbi.ulg.ac.be/handle/2268/6123)
+- [sur la confrontation des analyses](http://publications.icd.utt.fr/71376a63935238483d1e86d5690004a3)
+- [sur le paradoxe d'un usage qualitatif de la lexicométrie](http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e610590)
