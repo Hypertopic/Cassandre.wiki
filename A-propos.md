@@ -27,7 +27,7 @@ Il existe plusieurs marqueurs pour désigner un même phénomène. Les marqueurs
 Par exemple, le registre des `relations familiales` pourrait comporter les marqueurs `père`, `papa`, `mère`, `maman`, `frère`, `soeur` ; celui de la `critique` pourrait contenir `soi-disant`, `censé`, `aurait`, `pseudo`.
 Pour éviter toute induction amplifiante, les marqueurs sont propres à un corpus et à une analyse et doivent par ailleurs être testés en contexte et amendés au fil de l'analyse.
 
-L'ensemble des registres construits par un utilisateur constitue son **cadre d'analyse**, propre à sa problématique et son corpus.
+L'ensemble des registres construits par un utilisateur (ou une équipe) pour une problématique donnée s'appelle son "**cadre d'analyse**".
 
 Confrontation des analyses
 --------------------------
