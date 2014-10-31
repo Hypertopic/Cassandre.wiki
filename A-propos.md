@@ -18,6 +18,17 @@ Cassandre ne fait pas tout. Si votre objectif apparaît dans les suivants, mieux
 - Établir des tableaux de fréquences,
 - Générer automatiquement des plans factoriels ou des cartes de thèmes.
 
+Un peu de vocabulaire...
+------------------------
+
+Vu que les mots-clefs permettent d'identifier des phénomènes humains ou sociaux dans les textes, on appelle ces mots-clés des **marqueurs**.
+
+Il existe plusieurs marqueurs pour désigner un même phénomène. Les marqueurs sont donc réunis en listes que l'on appelle **registres**. Les registres constituent les catégories d'analyse du chercheur. 
+Par exemple, le registre des `relations familiales` pourrait comporter les marqueurs : `père`, `papa`, `mère`, `maman`, `frère`, `soeur` ; celui de la `critiques` pourrait contenir : `soi-disant`, `censé`, `aurait`, `pseudo`.
+Pour éviter toute généralisation hâtive, les marqueurs sont propres à un corpus et à une analyse. Ils doivent aussi être testés avec soin et amendés au fil de l'analyse.
+
+L'ensemble des registres construits par un utilisateur constitue son **cadre d'analyse**, propre à sa problématique et ses corpus.
+
 Confrontation des analyses
 --------------------------
 
