@@ -7,13 +7,6 @@ Cassandre helps the researchers to build analytical frameworks consistent with t
 Case studies
 ------------
 
-Qualitative analysis of texts:
-
 * [Civil society](../../Protocol/wiki/Civil-society)
 * [Financial-crisis](../../../Hypertopic/Protocol/wiki/Financial-crisis)
 * [Risks perception](../../Protocol/wiki/Risks-perception)
-
-References
-----------
-
-- 
