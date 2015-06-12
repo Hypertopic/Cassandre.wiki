@@ -11,9 +11,11 @@ Il est possible de supprimer un journal de bord, uniquement dans le cas où l'ut
 
 # La vue synthétique
 
-Cette interface correspond au menu principal d'un projet en particulier, depuis celle-ci il est possible
+Cette interface correspond au menu principal d'un projet en particulier, depuis celle-ci il est possible de visualiser les différents comptes-rendus créés et leurs liens.
 
 ![](https://utt.mybalsamiq.com/mockups/3204402.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
+
+Le panneau situé à gauche 
 
 # La vue détaillée
 
