@@ -1,6 +1,7 @@
 # La consultation des Journaux de bord
 
 Cette interface est assimilable au menu principal de l'outil, d'ici il est possible d'accéder à tous les projets auxquels participe l'utilisateur connecté.
+
 ![](https://utt.mybalsamiq.com/mockups/3204377.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
 Les différentes pastilles visibles sur les journaux de bord permettent :
