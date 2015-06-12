@@ -1,0 +1,15 @@
+# La consultation des Journaux de bord
+
+Cette interface est assimilable au menu principal de l'outil, d'ici il est possible d'accéder à tous les projets auxquels participe l'utilisateur connecté.
+![](https://utt.mybalsamiq.com/mockups/3204377.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
+
+Les différentes pastilles visibles sur les journaux de bord permettent :
+- Rouge : Nombre de comptes-rendus créés dans le journal de bord en question,
+- Bleu : Nombre de collaborateurs associés au journal de bord, créateur du journal de bord exclu,
+
+Il est possible de supprimer un journal de bord, uniquement dans le cas où l'utilisateur serait le créateur du dit journal de bord, via la croix rouge en haut à gauche de l'icône de journal.
+
+# La vue synthétique
+
+# La vue détaillée
+
