@@ -21,5 +21,10 @@ Le panneau situé à gauche permet d'effectuer différentes recherches sur les c
 - Par auteur,
 - Par date de création.
 
+L'icône en forme d'horloge situé en haut à gauche permet, via un clic, de faire apparaître un panneau de monitoring offrant l'accès à un certain nombre d'informations :
+- La consultation des comptes-rendus du journal de bord,
+- La création et modification de ces derniers, 
+- L'ajout de commentaires.
+
 # La vue détaillée
 
