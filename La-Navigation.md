@@ -15,7 +15,11 @@ Cette interface correspond au menu principal d'un projet en particulier, depuis 
 
 ![](https://utt.mybalsamiq.com/mockups/3204402.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
-Le panneau situé à gauche 
+Le panneau situé à gauche permet d'effectuer différentes recherches sur les comptes-rendus :
+- Par titre, 
+- Par type,
+- Par auteur,
+- Par date de création.
 
 # La vue détaillée
 
