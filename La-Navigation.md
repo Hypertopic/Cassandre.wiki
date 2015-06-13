@@ -39,3 +39,11 @@ Cette vue se décompose en 2 parties :
 
 ![](https://utt.mybalsamiq.com/mockups/3176608.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
+Dans le bas de la partie gauche se trouve un bouton permettant de modifier les ancrages.
+
+Dans le haut de la droite se trouve un ensemble d'icônes permettant d'accéder aux fonctionnalités suivantes :
+- Partager le compte-rendu,
+- Afficher les notifications relatives au compte-rendu consulté,
+- Passer en mode édition,
+- Créer un compte-rendu ancré sur le compte-rendu consulté.
+
