@@ -37,3 +37,5 @@ Cette vue se décompose en 2 parties :
  - la consultation du compte-rendu,
  - l'édition du compte-rendu.
 
+![](https://utt.mybalsamiq.com/mockups/3176608.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
+
