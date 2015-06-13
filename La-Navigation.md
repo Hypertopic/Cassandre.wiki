@@ -27,5 +27,7 @@ L'icône en forme d'horloge situé en haut à gauche permet, via un clic, de fai
 - La création et modification de ces derniers, 
 - L'ajout de commentaires.
 
+Les 3 documents colorés avec un "+" en haut à droite permettent de créer des comptes-rendus sans ancrages.
+
 # La vue détaillée
 
