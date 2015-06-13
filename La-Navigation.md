@@ -31,3 +31,9 @@ Les 3 documents colorés avec un "+" en haut à droite permettent de créer des 
 
 # La vue détaillée
 
+Cette vue se décompose en 2 parties : 
+- la partie gauche gérant les ancrages du compte-rendu consulté, aussi bien les comptes-rendus sur lesquels se base le compte-rendu consulté que les comptes-rendus ancrés sur le compte-rendu consulté,
+- la partie droite offrant 2 visions :
+ - la consultation du compte-rendu,
+ - l'édition du compte-rendu.
+
