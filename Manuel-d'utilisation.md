@@ -1,6 +1,6 @@
 Ce manuel a pour but d'expliquer le fonctionnement du logiciel "Cassandre" et ses choix de conception.
 
-# Partie 1 : Introduction
+# Partie 1 : [Introduction](https://github.com/Hypertopic/Cassandre/wiki/Introduction)
 
 Afin de bien cerner le logiciel, il est nécessaire de s'intéresser à la méthode d'analyse qualitative elle-même. Cette partie posera les bases indispensables à la compréhension de cette méthode.
 
