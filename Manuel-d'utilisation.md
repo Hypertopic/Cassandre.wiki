@@ -12,7 +12,7 @@ Il s'agit d'une entrée en matière au logiciel Cassandre. Il est important de b
 - Parcourir les comptes-rendus
 - Consulter un compte-rendu en particulier
 
-# Partie 3 : Gestion d'un journal de bord
+# Partie 3 : [Gestion d'un journal de bord](https://github.com/Hypertopic/Cassandre/wiki/Gestion-d%27un-journal-de-bord)
 
 Au sein de cette deuxième partie, nous présenterons toutes les fonctionnalités liées de près ou de loin à la création d'un journal de bord 
 
