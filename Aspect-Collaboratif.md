@@ -11,8 +11,9 @@ Au moment du partage, il y a deux possibilités :
 * soit cette personne est un utilisateur externe, un email sera envoyée à l'adresse indiquée contenant une URL accessible sans création de compte.
 
 # Commenter un compte-rendu
-Les utilisateurs externes ont la possibilité de laisser des commentaires sur les comptes-rendus.
+Les utilisateurs externes ont la possibilité de laisser des commentaires sur les comptes-rendus. Ils peuvent également citer une partie du texte s'ils en ont besoin.
 
+![](https://utt.mybalsamiq.com/mockups/3209209.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
 # Voir les dernières actions sur un compte-rendu
 Lors de la consultation d'un compte-rendu, on peut voir les dernières actions réalisées sur ce dernier en cliquant sur l'icône "horloge". 
