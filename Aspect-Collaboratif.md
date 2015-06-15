@@ -15,6 +15,8 @@ Les utilisateurs externes ont la possibilité de laisser des commentaires sur le
 
 ![](https://utt.mybalsamiq.com/mockups/3209209.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
+Après avoir sélectionné le texte que l'utilisateur désire citer, un clic droit permettra d'obtenir l'option "citer", le texte sera alors automatiquement ajouté dans le corps du commentaire. 
+
 # Voir les dernières actions sur un compte-rendu
 Lors de la consultation d'un compte-rendu, on peut voir les dernières actions réalisées sur ce dernier en cliquant sur l'icône "horloge". 
 
