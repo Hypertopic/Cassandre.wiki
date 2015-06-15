@@ -11,7 +11,11 @@ Au moment du partage, il y a deux possibilités :
 * soit cette personne est un utilisateur externe, un email sera envoyée à l'adresse indiquée contenant une URL accessible sans création de compte.
 
 # Commenter un compte-rendu
-Les utilisateurs externes ont la possibilité de laisser des commentaires sur les comptes-rendus. Ils peuvent également citer une partie du texte s'ils en ont besoin.
+Les utilisateurs externes ont la possibilité de laisser des commentaires sur les comptes-rendus.
+Deux types d'utilisateur peuvent poster des commentaires:
+- Un collaborateur (Adhérant): dans ce cas ses informations de connexion seront récupérer pour l'identifier (nom d'utilisateur).
+- Un invité (non adhérant): Dan ce cas il doit donner les informations nécessaires à son identification (nom, prénom).
+Lors d'un commentaire, le commentateur à la possibilité de citer un auteur ou de citer une partie de compte-rendu à commenter.
 
 ![](https://utt.mybalsamiq.com/mockups/3209209.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
