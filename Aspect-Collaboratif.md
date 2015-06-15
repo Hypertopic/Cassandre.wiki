@@ -22,4 +22,4 @@ Lors de la consultation d'un compte-rendu, on peut voir les dernières actions r
 On peut ensuite filtrer l'affichage afin de ne visualiser qu'un type d'action : 
 - l'oeil permettra de voir les consultations du compte-rendu par des personnes extérieures
 - le crayon permettra de voir les dernières modifications du compte-rendu
-- les bulles permettront d'afficher les commentaires du compte-rendu
+- les bulles permettront d'afficher les commentaires
