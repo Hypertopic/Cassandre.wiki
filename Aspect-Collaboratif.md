@@ -14,3 +14,5 @@ Au moment du partage, il y a deux possibilités :
 Les utilisateurs externes ont la possibilité de laisser des commentaires sur les comptes-rendus.
 
 
+# Voir les dernières actions sur un compte-rendu
+
