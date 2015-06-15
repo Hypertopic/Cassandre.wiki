@@ -15,4 +15,11 @@ Les utilisateurs externes ont la possibilité de laisser des commentaires sur le
 
 
 # Voir les dernières actions sur un compte-rendu
+Lors de la consultation d'un compte-rendu, on peut voir les dernières actions réalisées sur ce dernier en cliquant sur l'icône "horloge". 
 
+![](https://utt.mybalsamiq.com/mockups/3205118.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
+
+On peut ensuite filtrer l'affichage afin de ne visualiser qu'un type d'action : 
+- l'oeil permettra de voir les consultations du compte-rendu par des personnes extérieures
+- le crayon permettra de voir les dernières modifications du compte-rendu
+- les bulles permettront d'afficher les commentaires du compte-rendu
