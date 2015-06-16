@@ -6,7 +6,7 @@ Cette interface est assimilable au menu principal de l'outil, d'ici il est possi
 
 Les différentes pastilles visibles sur les journaux de bord indiquent :
 - Rouge : Nombre de comptes-rendus créés dans le journal de bord en question,
-- Bleu : Nombre de collaborateurs associés au journal de bord, créateur du journal de bord exclu,
+- Bleu : Nombre de collaborateurs associés au journal de bord, utilisateur couramment connecté exclu,
 
 Il est possible de supprimer un journal de bord, uniquement dans le cas où l'utilisateur serait le créateur du dit journal de bord, via la croix rouge en haut à gauche de l'icône de journal.
 
