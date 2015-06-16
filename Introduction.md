@@ -15,4 +15,4 @@ Cette deuxième version majeure du logiciel, nommée Cassandre 2, intégrera la 
 
 L'idée générale derrière la conception de ce logiciel est d'obtenir un outil fidèle à la théorie ancrée en proposant une certaine liberté aux utilisateurs. En effet, il est indispensable de refléter la réalité et de concevoir un outil qui réprésente la pratique des sociologues en situation réelle, en somme proposer un outil pratique et didactique.
 
-C'est pourquoi, bien que largement influencé par la théorie ancrée, le logiciel propose une marge de liberté aux utilisateurs. Afin de concerver l'apport didactique, nous verrons que le logiciel impose discrètement aux utilisateurs de procéder comme la théorie l'indique, sans jamais faire obstacle à sa volonté.
+C'est pourquoi, bien que largement influencé par la théorie ancrée, le logiciel propose une marge de liberté aux utilisateurs. Afin de concerver l'apport didactique, nous verrons que le logiciel impose discrètement aux utilisateurs de procéder comme la théorie l'indique, sans jamais faire obstacle à leur volonté.
