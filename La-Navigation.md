@@ -47,3 +47,5 @@ Dans le haut de la droite se trouve un ensemble d'icônes permettant d'accéder 
 - Passer en mode édition,
 - Créer un compte-rendu ancré sur le compte-rendu consulté.
 
+Le volet vertical au bord droit de la fenêtre est un panneau de navigation. Ce panneau liste tous les comptes-rendus qui ancrent le compte-rendu consulté. Cette fonctionnalité permet une navigation de compte-rendu vers compte-rendu.
+
