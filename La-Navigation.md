@@ -4,7 +4,7 @@ Cette interface est assimilable au menu principal de l'outil, d'ici il est possi
 
 ![](https://utt.mybalsamiq.com/mockups/3204377.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
-Les différentes pastilles visibles sur les journaux de bord permettent :
+Les différentes pastilles visibles sur les journaux de bord indiquent :
 - Rouge : Nombre de comptes-rendus créés dans le journal de bord en question,
 - Bleu : Nombre de collaborateurs associés au journal de bord, créateur du journal de bord exclu,
 
