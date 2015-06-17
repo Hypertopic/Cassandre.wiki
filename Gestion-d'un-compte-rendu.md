@@ -49,7 +49,7 @@ Après que le chercheur ait effectué son compte-rendu de terrain, il se sert de
 
 La figure ci-dessous représente la maquette dédiée à cette fonctionnalité. 
 
-[Rédiger une table de propriétés](https://utt.mybalsamiq.com/projects/cassandre/Table%20de%20propri%C3%A9t%C3%A9s.jpeg?version=12&etag=5eMOoVIEgJmu09fiiNwJiviwqXm5jG_s)
+![https://utt.mybalsamiq.com/projects/cassandre/Table%20de%20propri%C3%A9t%C3%A9s.jpeg?version=12&etag=5eMOoVIEgJmu09fiiNwJiviwqXm5jG_s](Rédiger une table de propriétés)
 
 Comme nous pouvons le voir, la partie "Ancrages" liste tous les compte-rendus de terrain qui sont référencés dans la table de propriétés qui se trouve à droite de la fenêtre. Cette table regroupe la liste des références (dans le compte-rendu de terrain) impliquant un acteur (colonne à l'extrémité gauche) sur une propriété particulière (ligne tout en haut).
 
