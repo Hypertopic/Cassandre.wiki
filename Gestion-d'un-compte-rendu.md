@@ -45,7 +45,11 @@ La maquette présentée précédemment ne peut s’appliquer que pour les compte
 
 La table des propriétés est un compte-rendu théorique. Mais ce n’est pas un CR textuel : il se présente sous la forme d’un tableau.
 
-Après que le chercheur ait effectué son compte-rendu de terrain, il se sert de la fonction d’étiquetage pour surligner les expressions ou mots pertinents pour la suite de son analyse. Ces mots ou expressions surlignés sont appelés propriétés. C'est ainsi qu'il a besoin de les classifier dans une table en fonction de leur pertinence et des acteurs qui sont concernés. Voilà pourquoi nous avons voulu mettre en exergue la fonctionnalité qui permettrait au chercheur d'enregistrer ses tables de propriétés. La figure ci-dessous représente la maquette dédiée à cette fonctionnalité. https://utt.mybalsamiq.com/projects/cassandre/Table%20de%20propri%C3%A9t%C3%A9s.jpeg?version=12&etag=5eMOoVIEgJmu09fiiNwJiviwqXm5jG_s
+Après que le chercheur ait effectué son compte-rendu de terrain, il se sert de la fonction d’étiquetage pour surligner les expressions ou mots pertinents pour la suite de son analyse. Ces mots ou expressions surlignés sont appelés propriétés. C'est ainsi qu'il a besoin de les classifier dans une table en fonction de leur pertinence et des acteurs qui sont concernés. Voilà pourquoi nous avons voulu mettre en exergue la fonctionnalité qui permettrait au chercheur d'enregistrer ses tables de propriétés. 
+
+La figure ci-dessous représente la maquette dédiée à cette fonctionnalité. 
+
+[Rédiger une table de propriétés](https://utt.mybalsamiq.com/projects/cassandre/Table%20de%20propri%C3%A9t%C3%A9s.jpeg?version=12&etag=5eMOoVIEgJmu09fiiNwJiviwqXm5jG_s)
 
 Comme nous pouvons le voir, la partie "Ancrages" liste tous les compte-rendus de terrain qui sont référencés dans la table de propriétés qui se trouve à droite de la fenêtre. Cette table regroupe la liste des références (dans le compte-rendu de terrain) impliquant un acteur (colonne à l'extrémité gauche) sur une propriété particulière (ligne tout en haut).
 
