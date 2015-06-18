@@ -129,7 +129,7 @@ Par défaut, les comptes-rendus proposés, sont ceux sur lesquelles devrait s’
 
 Pour consulter une ancre, il suffit de cliquer sur le chevron en haut et à droite de chacun des ancrages pour pouvoir la dérouler. Cet affichage montre des informations basiques sur le compte-rendu.
 
-Pour consulter le compte rendu ancrer, il suffit de cliquer sur le bouton “Lire la suite”.
+Pour consulter le compte rendu ancré, il suffit de cliquer sur le bouton “Lire la suite”.
 
 Comme on peut le voir sur la fenêtre de consultation, il existe un code couleur pour chacun des comptes rendus ancrés.
 
