@@ -12,7 +12,7 @@ Il est possible de supprimer un journal de bord, uniquement dans le cas où l'ut
 
 # La vue synthétique
 
-Cette interface correspond au menu principal d'un journal de bord en particulier, depuis celle-ci il est possible de visualiser les différents comptes-rendus créés et leurs liens (acranges/ancrés).
+Cette interface correspond au menu principal d'un journal de bord en particulier, depuis celle-ci il est possible de visualiser les différents comptes-rendus créés et leurs liens (ancrages/ancrés).
 
 ![](https://utt.mybalsamiq.com/mockups/3204402.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
@@ -27,7 +27,7 @@ L'icône en forme d'horloge situé en haut à gauche permet, via un clic, de fai
 - La création et modification de ces derniers, 
 - L'ajout de commentaires.
 
-Les 3 documents colorés avec un "+" en haut à droite permettent de créer des comptes-rendus sans ancrages.
+Les 3 documents colorés avec un "+" en haut à droite permettent de créer des comptes-rendus sans ancrage.
 
 # La vue détaillée
 
