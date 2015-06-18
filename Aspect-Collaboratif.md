@@ -13,9 +13,9 @@ Au moment du partage, il y a deux possibilités :
 # Commenter un compte-rendu
 Les utilisateurs externes ont la possibilité de laisser des commentaires sur les comptes-rendus.
 Deux types d'utilisateur peuvent poster des commentaires:
-- Un collaborateur (Adhérant): dans ce cas ses informations de connexion seront récupérer pour l'identifier (nom d'utilisateur).
-- Un invité (non adhérant): Dan ce cas il doit donner les informations nécessaires à son identification (nom, prénom).
-Lors d'un commentaire, le commentateur à la possibilité de citer un auteur ou de citer une partie de compte-rendu à commenter.
+- Un collaborateur (Adhérent): dans ce cas ses informations de connexion seront récupérer pour l'identifier (nom d'utilisateur).
+- Un invité (non adhérent): Dan ce cas il doit donner les informations nécessaires à son identification (nom, prénom).
+Lors d'un commentaire, le commentateur a la possibilité de citer un auteur ou de citer une partie de compte-rendu à commenter.
 
 ![](https://utt.mybalsamiq.com/mockups/3209209.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
@@ -27,7 +27,7 @@ Lors de la consultation d'un compte-rendu, on peut voir les dernières actions r
 ![](https://utt.mybalsamiq.com/mockups/3205118.png?key=32178ee603e0f87bac6e519b360144e44b3e5116)
 
 On peut ensuite filtrer l'affichage afin de ne visualiser qu'un type d'action : 
-- l'oeil permettra de voir les consultations du compte-rendu par des personnes extérieures
+- l’œil permettra de voir les consultations du compte-rendu par des personnes extérieures
 - le crayon permettra de voir les dernières modifications du compte-rendu
 - les bulles permettront d'afficher les commentaires
 
