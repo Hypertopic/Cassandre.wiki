@@ -1,4 +1,4 @@
-Cassandre est une plateforme libre d'**analyse collaborative de textes** basée sur la visualisation en [concordance](http://www.squash.ulg.ac.be/logiciels/fonctionnalite/concordance) et la création de [registres](http://www.squash.ulg.ac.be/logiciels/fonctionnalite/registers).
+Cassandre est une plateforme libre d'**analyse collaborative de textes** basée sur la tenue du journal de bord ainsi que la création de [registres](http://www.squash.ulg.ac.be/logiciels/fonctionnalite/registers) visualisés sous forme de [concordances](http://www.squash.ulg.ac.be/logiciels/fonctionnalite/concordance) .
 
 Conçu pour assister les chercheurs en sciences humaines et sociales, Cassandre est un outil *interactif* d'analyse qualitative. 
 
