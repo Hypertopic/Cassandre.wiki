@@ -1,4 +1,4 @@
-Ces notes d'installation ne concernent que les administrateurs systême souhaitant installer Cassandre dans leur institution. **Ne suivez pas ces notes si vous souhaitez simplement utiliser Cassandre**; connectez-vous simplement à un [serveur existant](../../../Protocol/wiki/Journal-pour-l'analyse-qualitative). Si vous ne savez pas où en trouvez un, n'hésitez pas à contacter Christophe Lejeune ou Aurélien Bénel, qui vous indiqueront comment accéder à un serveur proche de vous. 
+Ces notes d'installation ne concernent que les administrateurs systême souhaitant installer Cassandre dans leur institution. **Ne suivez pas ces notes si vous souhaitez simplement utiliser Cassandre**; connectez-vous simplement à un [serveur existant](../../Protocol/wiki/Journal-pour-l'analyse-qualitative). Si vous ne savez pas où en trouvez un, n'hésitez pas à contacter Christophe Lejeune ou Aurélien Bénel, qui vous indiqueront comment accéder à un serveur proche de vous. 
 
 
 * Mettre à jour le serveur 
