@@ -58,7 +58,8 @@ forever start app.js
 | `couch_httpd_auth` | `proxy_use_secret` | true | 
 | | secret | secretkeyforcouchdbauthtoken | 
 | `chttpd` | `authentication_handlers` | `{chttpd_auth, cookie_authentication_handler}, {chttpd_auth, proxy_authentication_handler}, {chttpd_auth, default_authentication_handler}`| 
- 
+
+* Créer un mot de passe administrateur dans CouchDB (via Fauxton). Ceci permettra de quitter l'`admin party`. Tant que l'on ne crée par de compte adminitrateur, tous les utilisateurs ont des droits d'administration. La gestion des accès de AAAforREST n'opère donc pas. 
 * [Installer AAAforRest](https://github.com/Hypertopic/AAAforREST)  (sources récupérées sur un client avec Couchapp puis copiées via SSH sur le serveur) 
 ``` 
 cd AAAforREST 
